@@ -10,6 +10,14 @@
 
 A one-page resume for students and graduates of the University of Sydney in Sydney, New South Wales, applying in software and IT: education, experience, projects and technical skills. Single column, easy to read and friendly to applicant tracking systems. Edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of University of Sydney (USYD) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+University of Sydney resume template, University of Sydney resume, University of Sydney CV, USYD resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
